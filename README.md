@@ -39,7 +39,8 @@ invalid arguments. Its canonical contracts are `schemas/events-schema.json` and
 the existing groups. Checked-in fixtures are examples, not approved listings.
 
 The **Validate Community Schemas** GitHub Actions workflow runs the same smoke
-checks and regression tests on every PR and push to `main`. The separate
+checks and `npm test` (schema/CLI and mocked discovery regression suites) on every
+PR and push to `main`. The separate
 `npm run validate:data` command and **Validate Corkboard Data** workflow continue
 to validate published CNMid corkboard items against their own contract.
 
@@ -48,3 +49,41 @@ exclusions, source truth, host affiliation, freshness, and duplicate detection
 remain outside these event/speaker schema checks. A valid record must still pass
 the relevant editorial review; this change does not add those policies to either
 schema.
+
+## Discovery Safety and Local Configuration
+Copy `.env.example` to `.env` at the repository root and supply the Firecrawl and
+Gemini values privately. Existing environment variables take precedence; `.env`
+is ignored by Git. Never commit or share real keys. `npm run discover` is the
+**live, credit-consuming** entrypoint; it is not part of the test suite.
+
+Before either provider is called, discovery sums `usage.runs` credits in the
+rolling **(now minus seven days, now]** window and checks the configured
+`weeklySpendingCeiling` (currently **35**). Cached calendar-week totals are not
+trusted. A record exactly seven days old has expired; timezone offsets are
+compared as instants.
+
+The full enabled batch (at most five Firecrawl attempts) must fit. For example,
+30 logged + 5 planned is allowed; 31 + 5 or any run at/above 35 is skipped in full
+with a message and **exit code 0**, before credential checks, output creation, or
+provider calls. Invalid/future-dated history or invalid credit values fail closed
+with a nonzero exit. The existing emergency stop remains enforced.
+
+For an allowed, configured run, the pending-output directory is created
+recursively if missing; existing queued records are preserved. Each attempted
+Firecrawl request counts as one logged credit, including failed/thrown requests.
+Attempted spend is persisted even if a later request or extraction step throws.
+The cached `creditsConsumedCurrentWeek` and `weekStartIso` are refreshed to reflect
+the rolling window. These are local logged-credit limits, not provider billing
+telemetry. Run workers serially against a shared ledger; the pre-flight check is
+not a cross-process locking/reservation system.
+
+```bash
+npm test                    # All schema/CLI and discovery regression tests
+npm run test:discovery      # Only the mocked budget/startup/accounting tests
+npm run validate:schemas
+npm run validate:data
+```
+
+Discovery tests use temporary data, dummy credentials and mocked providers; live
+fetches are blocked. They spend **zero discovery credits** and do not modify the
+committed ledger, sources, or corkboard records.

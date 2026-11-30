@@ -11,6 +11,8 @@
     "validate:data": "tsx packages/schema/validate.ts",
     "validate:schemas": "tsx packages/schema/validate-contracts.ts",
     "test:schemas": "tsx --test tests/schema-contracts.test.ts",
+    "test:discovery": "tsx --test tests/discovery.test.ts",
+    "test": "npm run test:schemas && npm run test:discovery",
     "discover": "tsx worker/discover.ts"
   },
   "keywords": [],
