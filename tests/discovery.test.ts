@@ -303,12 +303,24 @@ test("Gemini 503 fallback does not consume extra Firecrawl credits", async (t) =
     const url = String(input);
     calls.push(url);
     if (url.includes("firecrawl.dev")) return Response.json({ data: { markdown: "Example page" } });
-    if (url.includes("gemini-3.8-flash")) return new Response("Busy", { status: 503 });
+    if (url.includes("gemini-3.5-flash-lite")) return new Response("Busy", { status: 503 });
     return Response.json({ candidates: [{ content: { parts: [{ text: "[]" }] } }] });
   };
   await runDiscovery(options(ws.cwd, fetchImpl));
   assert.equal(calls.length, 3);
-  assert.ok(calls[2].includes("gemini-3.6-flash"));
+  assert.ok(calls[1].includes("gemini-3.5-flash-lite"));
+  assert.ok(calls[2].includes("gemini-3.1-flash-lite"));
+  assert.ok(calls.every((url) => !url.includes("gemini-3.8-flash") && !url.includes("gemini-3.6-flash")));
+  assert.equal(ws.readLedger().usage.runs.at(-1).creditsSpent, 1);
+});
+
+test("Gemini extraction starts directly with the supported Flash-Lite primary", async (t) => {
+  const ws = workspace(t);
+  const fake = providers();
+  await runDiscovery(options(ws.cwd, fake.fetchImpl));
+  assert.equal(fake.calls.length, 2);
+  assert.ok(fake.calls[1].includes("/models/gemini-3.5-flash-lite:generateContent"));
+  assert.ok(fake.calls.every((url) => !url.includes("gemini-3.8-flash") && !url.includes("gemini-3.6-flash")));
   assert.equal(ws.readLedger().usage.runs.at(-1).creditsSpent, 1);
 });
 
