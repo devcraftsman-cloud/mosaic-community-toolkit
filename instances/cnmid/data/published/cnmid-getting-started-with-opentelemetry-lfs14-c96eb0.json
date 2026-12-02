@@ -1,0 +1,48 @@
+{
+  "id": "cnmid-getting-started-with-opentelemetry-lfs14-c96eb0",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "learning-library",
+  "title": "Getting Started with OpenTelemetry (LFS148)",
+  "summary": "Learn to use OpenTelemetry to build and manage unified observability, skills increasingly important to IT and cloud-native environments.",
+  "canonicalUrl": "https://training.linuxfoundation.org/training/getting-started-with-opentelemetry-lfs148/",
+  "alternateUrls": [],
+  "sourceId": "cncf-free-courses",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "The Linux Foundation"
+  },
+  "participation": {
+    "mode": "async-contribution"
+  },
+  "dates": {
+    "discoveredAt": "2026-12-02T20:01:20.675Z",
+    "lastVerifiedAt": "2026-12-02T20:01:20.675Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "free-tech-courses",
+    "cloud-native",
+    "opentelemetry",
+    "observability"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-02T20:01:20.675Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://training.linuxfoundation.org/resources/?_sft_content_type=free-course"
+    },
+    {
+      "timestamp": "2026-12-02T21:28:02.245Z",
+      "actor": "britany",
+      "action": "approved",
+      "note": "Promoted from discovery pending queue after editorial review."
+    }
+  ],
+  "humanVerifiedBy": "britany",
+  "humanVerifiedAt": "2026-12-02T21:28:02.245Z"
+}

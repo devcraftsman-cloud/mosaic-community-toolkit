@@ -1,0 +1,48 @@
+{
+  "id": "cnmid-feature-flagging-with-openfeature-lfs140-ca7efd",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "learning-library",
+  "title": "Feature Flagging with OpenFeature (LFS140)",
+  "summary": "Learn hands-on to evaluate flags, run experiments, and manage rollouts with OpenFeature for safer, faster cloud-native deployments.",
+  "canonicalUrl": "https://training.linuxfoundation.org/training/feature-flagging-with-openfeature-lfs140/",
+  "alternateUrls": [],
+  "sourceId": "cncf-free-courses",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "The Linux Foundation"
+  },
+  "participation": {
+    "mode": "async-contribution"
+  },
+  "dates": {
+    "discoveredAt": "2026-12-02T20:01:20.675Z",
+    "lastVerifiedAt": "2026-12-02T20:01:20.675Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "free-tech-courses",
+    "cloud-native",
+    "openfeature",
+    "devops"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-02T20:01:20.675Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://training.linuxfoundation.org/resources/?_sft_content_type=free-course"
+    },
+    {
+      "timestamp": "2026-12-02T21:28:02.245Z",
+      "actor": "britany",
+      "action": "approved",
+      "note": "Promoted from discovery pending queue after editorial review."
+    }
+  ],
+  "humanVerifiedBy": "britany",
+  "humanVerifiedAt": "2026-12-02T21:28:02.245Z"
+}

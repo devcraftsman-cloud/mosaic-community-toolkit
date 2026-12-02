@@ -1,0 +1,48 @@
+{
+  "id": "cnmid-scaling-cloud-native-applications-with-k-39dc59",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "learning-library",
+  "title": "Scaling Cloud Native Applications with KEDA (LFEL1014)",
+  "summary": "Enroll today to quickly understand how to design and deploy applications that can dynamically scale using KEDA in this free course.",
+  "canonicalUrl": "https://training.linuxfoundation.org/express-learning/scaling-cloud-native-applications-with-keda-lfel1014/",
+  "alternateUrls": [],
+  "sourceId": "cncf-free-courses",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "The Linux Foundation"
+  },
+  "participation": {
+    "mode": "async-contribution"
+  },
+  "dates": {
+    "discoveredAt": "2026-12-02T20:01:20.675Z",
+    "lastVerifiedAt": "2026-12-02T20:01:20.675Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "free-tech-courses",
+    "cloud-native",
+    "keda",
+    "scaling"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-02T20:01:20.675Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://training.linuxfoundation.org/resources/?_sft_content_type=free-course"
+    },
+    {
+      "timestamp": "2026-12-02T21:28:02.245Z",
+      "actor": "britany",
+      "action": "approved",
+      "note": "Promoted from discovery pending queue after editorial review."
+    }
+  ],
+  "humanVerifiedBy": "britany",
+  "humanVerifiedAt": "2026-12-02T21:28:02.245Z"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cnmid-getting-started-with-github-copilot-2ceae7",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "builders-corner",
+  "title": "Getting Started with GitHub Copilot",
+  "summary": "Learn, build, debug, and ship faster than ever with your favorite AI pair programmer using interactive tutorials.",
+  "canonicalUrl": "https://github.com/skills/getting-started-with-github-copilot",
+  "alternateUrls": [],
+  "sourceId": "github-skills",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "GitHub Skills"
+  },
+  "participation": {
+    "mode": "rsvp-requested"
+  },
+  "dates": {
+    "discoveredAt": "2026-12-02T20:00:53.958Z",
+    "lastVerifiedAt": "2026-12-02T20:00:53.958Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "git",
+    "github",
+    "hands-on",
+    "free-course"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-02T20:00:53.958Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://skills.github.com/"
+    },
+    {
+      "timestamp": "2026-12-02T21:28:02.245Z",
+      "actor": "britany",
+      "action": "approved",
+      "note": "Promoted from discovery pending queue after editorial review."
+    }
+  ],
+  "humanVerifiedBy": "britany",
+  "humanVerifiedAt": "2026-12-02T21:28:02.245Z"
+}

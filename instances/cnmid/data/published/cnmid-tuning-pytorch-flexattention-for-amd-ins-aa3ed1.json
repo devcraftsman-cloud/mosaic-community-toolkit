@@ -1,0 +1,50 @@
+{
+  "id": "cnmid-tuning-pytorch-flexattention-for-amd-ins-aa3ed1",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "builders-corner",
+  "title": "Tuning PyTorch FlexAttention for AMD Instinct GPUs",
+  "summary": "Explore technical guidelines and optimization strategies for tuning PyTorch FlexAttention to achieve high performance on AMD Instinct GPUs.",
+  "canonicalUrl": "https://www.amd.com/en/developer/resources/technical-articles/2026/tuning-pytorch-flexattention-for-amd-instinct-gpus.html",
+  "alternateUrls": [],
+  "sourceId": "amd-developer-hub",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "AMD"
+  },
+  "participation": {
+    "mode": "rsvp-requested"
+  },
+  "dates": {
+    "startsAt": "2026-12-01T00:00:00Z",
+    "discoveredAt": "2026-12-02T20:01:11.180Z",
+    "lastVerifiedAt": "2026-12-02T20:01:11.180Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "amd",
+    "rocm",
+    "ai-hardware",
+    "pytorch",
+    "gpus"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-02T20:01:11.180Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://www.amd.com/en/developer/resources/technical-articles.html"
+    },
+    {
+      "timestamp": "2026-12-02T21:28:02.245Z",
+      "actor": "britany",
+      "action": "approved",
+      "note": "Promoted from discovery pending queue after editorial review."
+    }
+  ],
+  "humanVerifiedBy": "britany",
+  "humanVerifiedAt": "2026-12-02T21:28:02.245Z"
+}

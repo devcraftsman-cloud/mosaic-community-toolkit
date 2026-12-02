@@ -1,0 +1,50 @@
+{
+  "id": "cnmid-beyond-counters-instruction-level-gpu-ho-f1a393",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "builders-corner",
+  "title": "Beyond Counters: Instruction-Level GPU Hotspot Profiling with PC Sampling",
+  "summary": "Discover advanced instruction-level GPU hotspot profiling techniques using PC Sampling in the ROCprofiler-SDK for performance optimization.",
+  "canonicalUrl": "https://rocm.blogs.amd.com/software-tools-optimization/pc-sampling-rocprofiler/README.html",
+  "alternateUrls": [],
+  "sourceId": "amd-developer-hub",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "AMD ROCm Blogs"
+  },
+  "participation": {
+    "mode": "rsvp-requested"
+  },
+  "dates": {
+    "startsAt": "2026-11-25T00:00:00Z",
+    "discoveredAt": "2026-12-02T20:01:11.180Z",
+    "lastVerifiedAt": "2026-12-02T20:01:11.180Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "amd",
+    "rocm",
+    "ai-hardware",
+    "profiling",
+    "tools"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-02T20:01:11.180Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://www.amd.com/en/developer/resources/technical-articles.html"
+    },
+    {
+      "timestamp": "2026-12-02T21:28:02.245Z",
+      "actor": "britany",
+      "action": "approved",
+      "note": "Promoted from discovery pending queue after editorial review."
+    }
+  ],
+  "humanVerifiedBy": "britany",
+  "humanVerifiedAt": "2026-12-02T21:28:02.245Z"
+}

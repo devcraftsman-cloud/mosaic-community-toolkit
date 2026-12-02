@@ -8,7 +8,7 @@ const readJson = (relativePath: string) => JSON.parse(
   fs.readFileSync(new URL(relativePath, import.meta.url), "utf8")
 );
 const directory = fs.readFileSync(new URL("../docs/student-perks-2026.md", import.meta.url), "utf8");
-const item = readJson("../instances/cnmid/cnmid-2026-student-perks-directory.json");
+const item = readJson("../instances/cnmid/data/published/cnmid-2026-student-perks-directory.json");
 const schema = readJson("../packages/schema/corkboard-item.schema.json");
 const sources = readJson("../instances/cnmid/sources.json");
 const ajv = new Ajv({ allErrors: true });
@@ -93,11 +93,10 @@ test("student directory draft has the requested canonical URL and schema-safe ta
   assert.ok(item.tags.every((tag: string) => !tag.startsWith("#")));
 });
 
-test("student directory remains an explicit review draft without fabricated human approval", () => {
-  assert.equal(item.status, "pending-review");
-  assert.equal(item.humanVerifiedBy, undefined);
-  assert.equal(item.humanVerifiedAt, undefined);
-  assert.match(directory, /not.*automatically loaded by the UI/);
+test("student directory reflects explicit human editorial approval", () => {
+  assert.equal(item.status, "approved");
+  assert.equal(item.humanVerifiedBy, "britany");
+  assert.ok(typeof item.humanVerifiedAt === "string" && item.humanVerifiedAt.length > 0);
 });
 
 test("UW Madison events route to a schema-supported community category", () => {

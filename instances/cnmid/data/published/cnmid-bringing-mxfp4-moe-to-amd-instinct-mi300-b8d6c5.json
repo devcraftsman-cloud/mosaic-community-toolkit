@@ -1,0 +1,50 @@
+{
+  "id": "cnmid-bringing-mxfp4-moe-to-amd-instinct-mi300-b8d6c5",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "builders-corner",
+  "title": "Bringing MXFP4 MoE to AMD Instinct MI300 Series GPUs with FlyDSL",
+  "summary": "Learn how to bring MXFP4 Mixture of Experts models to AMD Instinct MI300 Series GPUs using FlyDSL and ROCm software optimizations.",
+  "canonicalUrl": "https://rocm.blogs.amd.com/artificial-intelligence/gfx942-moe-mxfp4/README.html",
+  "alternateUrls": [],
+  "sourceId": "amd-developer-hub",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "AMD ROCm Blogs"
+  },
+  "participation": {
+    "mode": "rsvp-requested"
+  },
+  "dates": {
+    "startsAt": "2026-11-25T00:00:00Z",
+    "discoveredAt": "2026-12-02T20:01:11.180Z",
+    "lastVerifiedAt": "2026-12-02T20:01:11.180Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "amd",
+    "rocm",
+    "ai-hardware",
+    "mi300",
+    "flydsl"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-02T20:01:11.180Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://www.amd.com/en/developer/resources/technical-articles.html"
+    },
+    {
+      "timestamp": "2026-12-02T21:28:02.245Z",
+      "actor": "britany",
+      "action": "approved",
+      "note": "Promoted from discovery pending queue after editorial review."
+    }
+  ],
+  "humanVerifiedBy": "britany",
+  "humanVerifiedAt": "2026-12-02T21:28:02.245Z"
+}

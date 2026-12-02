@@ -1,7 +1,10 @@
 {
   "id": "cnmid-2026-student-perks-directory",
   "instanceId": "cnmid",
-  "communityIds": ["cnmid", "mosaic"],
+  "communityIds": [
+    "cnmid",
+    "mosaic"
+  ],
   "category": "learning-library",
   "title": "2026 Student Perks & Free Resources Directory",
   "summary": "Explore 66 student-focused tools, cloud offers, learning resources, and discounts across eight categories. Official links, eligibility caveats, and expired or unconfirmed promotion labels help you check terms before claiming.",
@@ -22,9 +25,15 @@
     "discoveredAt": "2026-12-02T20:15:02Z",
     "lastVerifiedAt": "2026-12-02T20:15:02Z"
   },
-  "status": "pending-review",
+  "status": "approved",
   "isSponsored": false,
-  "tags": ["student-perks", "free-tools", "cloud-credits", "ai-tools", "hackathon"],
+  "tags": [
+    "student-perks",
+    "free-tools",
+    "cloud-credits",
+    "ai-tools",
+    "hackathon"
+  ],
   "details": {
     "repoUrl": "https://github.com/devcraftsman-cloud/mosaic-community-toolkit"
   },
@@ -34,6 +43,14 @@
       "actor": "devbot",
       "action": "created-pending-review",
       "note": "Curated provider-linked directory with credit to jhaxce/student-perks. Documentation review does not assert individual eligibility or successful offer redemption. Draft is outside the published collection."
+    },
+    {
+      "timestamp": "2026-12-02T21:28:02.245Z",
+      "actor": "britany",
+      "action": "approved",
+      "note": "Verified and approved 2026 Student Perks & Free Resources Directory for CNMid/MOSAIC."
     }
-  ]
+  ],
+  "humanVerifiedBy": "britany",
+  "humanVerifiedAt": "2026-12-02T21:28:02.245Z"
 }

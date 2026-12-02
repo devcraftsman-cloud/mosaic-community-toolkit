@@ -18,7 +18,7 @@
       ],
       "maxCredits": 1,
       "enabled": true,
-      "lastScrapedAt": "2026-11-23T15:15:17.404Z"
+      "lastScrapedAt": "2026-12-02T20:01:11.182Z"
     },
     {
       "sourceId": "free-programming-books",
@@ -30,7 +30,7 @@
       ],
       "maxCredits": 1,
       "enabled": true,
-      "lastScrapedAt": "2026-11-23T15:15:18.251Z"
+      "lastScrapedAt": "2026-12-02T20:01:20.677Z"
     },
     {
       "sourceId": "madison-cncf-chapter",
@@ -42,7 +42,7 @@
       ],
       "maxCredits": 1,
       "enabled": true,
-      "lastScrapedAt": "2026-11-23T15:15:18.847Z"
+      "lastScrapedAt": "2026-12-02T20:01:25.838Z"
     },
     {
       "sourceId": "chicago-cncf-chapter",
@@ -142,7 +142,8 @@
         "hands-on",
         "free-course"
       ],
-      "enabled": true
+      "enabled": true,
+      "lastScrapedAt": "2026-12-02T20:00:23.278Z"
     },
     {
       "sourceId": "amd-developer-hub",
@@ -153,7 +154,8 @@
         "rocm",
         "ai-hardware"
       ],
-      "enabled": true
+      "enabled": true,
+      "lastScrapedAt": "2026-12-02T20:00:53.961Z"
     }
   ]
 }
