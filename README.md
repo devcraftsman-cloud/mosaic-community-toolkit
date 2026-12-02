@@ -39,8 +39,8 @@ invalid arguments. Its canonical contracts are `schemas/events-schema.json` and
 the existing groups. Checked-in fixtures are examples, not approved listings.
 
 The **Validate Community Schemas** GitHub Actions workflow runs the same smoke
-checks and `npm test` (schema/CLI and mocked discovery regression suites) on every
-PR and push to `main`. The separate
+checks and `npm test` (schema/CLI, mocked discovery, and curated-content regression
+suites) on every PR and push to `main`. The separate
 `npm run validate:data` command and **Validate Corkboard Data** workflow continue
 to validate published CNMid corkboard items against their own contract.
 
@@ -78,8 +78,9 @@ telemetry. Run workers serially against a shared ledger; the pre-flight check is
 not a cross-process locking/reservation system.
 
 ```bash
-npm test                    # All schema/CLI and discovery regression tests
+npm test                    # Schema/CLI, discovery, and curated-content tests
 npm run test:discovery      # Only the mocked budget/startup/accounting tests
+npm run test:content        # Student directory, draft record, and source routing
 npm run validate:schemas
 npm run validate:data
 ```
@@ -87,3 +88,26 @@ npm run validate:data
 Discovery tests use temporary data, dummy credentials and mocked providers; live
 fetches are blocked. They spend **zero discovery credits** and do not modify the
 committed ledger, sources, or corkboard records.
+
+### Extraction model selection
+The worker starts with stable [`gemini-3.5-flash-lite`](https://aistudio.google.com/docs/models/gemini-3.5-flash-lite)
+and falls back to stable [`gemini-3.1-flash-lite`](https://aistudio.google.com/docs/models/gemini-3.1-flash-lite)
+only on HTTP 503. It no longer probes the 3.8/3.6 Flash endpoints reported busy by
+organizers. Google's [deprecation table](https://ai.google.dev/gemini-api/docs/deprecations)
+reviewed December 2, 2026 still lists those endpoints without announced shutdown
+dates; 503 responses are not proof of deprecation. These model IDs are documented,
+not a claim that live capacity, credentials, or billing were tested.
+
+## Student Perks Directory
+See the [2026 Student Perks & Free Resources Directory](docs/student-perks-2026.md)
+for 66 provider-linked entries across eight categories, including free tiers,
+limited offers, paid discounts, and institution-provided licenses. Eligibility
+and `.edu` requirements are provider-specific; closed/unconfirmed promotions are
+explicitly labeled.
+
+The companion `instances/cnmid/cnmid-2026-student-perks-directory.json` is a
+`learning-library` **pending-review draft** at the requested instance-root
+location, not an automatically published pin. The content suite explicitly checks
+it against the unchanged Corkboard schema. The existing published-data validator
+and UI still read only the published collection; no publication pipeline or
+validation contract was changed.

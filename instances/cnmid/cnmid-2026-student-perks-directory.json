@@ -1,0 +1,39 @@
+{
+  "id": "cnmid-2026-student-perks-directory",
+  "instanceId": "cnmid",
+  "communityIds": ["cnmid", "mosaic"],
+  "category": "learning-library",
+  "title": "2026 Student Perks & Free Resources Directory",
+  "summary": "Explore 66 student-focused tools, cloud offers, learning resources, and discounts across eight categories. Official links, eligibility caveats, and expired or unconfirmed promotion labels help you check terms before claiming.",
+  "canonicalUrl": "https://github.com/devcraftsman-cloud/mosaic-community-toolkit/blob/main/docs/student-perks-2026.md",
+  "alternateUrls": [],
+  "sourceId": "organizer-manual",
+  "sourceType": "organizer-published",
+  "attribution": {
+    "publisherName": "CNMid / MOSAIC",
+    "licenseNote": "Directory highlights credit jhaxce/student-perks (MIT); upstream notice is retained in the document. Individual providers' terms apply."
+  },
+  "participation": {
+    "mode": "async-contribution",
+    "actionUrl": "https://github.com/devcraftsman-cloud/mosaic-community-toolkit/issues/new",
+    "notes": "Review provider eligibility and suggest corrections through the repository. Student verification takes place with providers, not CNMid."
+  },
+  "dates": {
+    "discoveredAt": "2026-12-02T20:15:02Z",
+    "lastVerifiedAt": "2026-12-02T20:15:02Z"
+  },
+  "status": "pending-review",
+  "isSponsored": false,
+  "tags": ["student-perks", "free-tools", "cloud-credits", "ai-tools", "hackathon"],
+  "details": {
+    "repoUrl": "https://github.com/devcraftsman-cloud/mosaic-community-toolkit"
+  },
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-02T20:15:02Z",
+      "actor": "devbot",
+      "action": "created-pending-review",
+      "note": "Curated provider-linked directory with credit to jhaxce/student-perks. Documentation review does not assert individual eligibility or successful offer redemption. Draft is outside the published collection."
+    }
+  ]
+}

@@ -12,7 +12,8 @@
     "validate:schemas": "tsx packages/schema/validate-contracts.ts",
     "test:schemas": "tsx --test tests/schema-contracts.test.ts",
     "test:discovery": "tsx --test tests/discovery.test.ts",
-    "test": "npm run test:schemas && npm run test:discovery",
+    "test:content": "tsx --test tests/student-perks.test.ts",
+    "test": "npm run test:schemas && npm run test:discovery && npm run test:content",
     "discover": "tsx worker/discover.ts"
   },
   "keywords": [],

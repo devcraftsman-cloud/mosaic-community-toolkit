@@ -5,6 +5,8 @@ import { pathToFileURL } from "node:url";
 import { checkDiscoveryBudget } from "./discovery-budget.ts";
 
 const MAX_CREDITS_THIS_RUN = 5;
+// Stable lightweight extraction models; bypass the endpoints reported busy by organizers.
+const GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"] as const;
 
 interface DiscoveryOptions {
   cwd?: string;
@@ -110,7 +112,7 @@ Markdown content:
 ${markdown}`;
 
       let gemRes;
-      for (const model of ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]) {
+      for (const model of GEMINI_MODELS) {
         gemRes = await fetchProvider(
           `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_KEY}`,
           {
