@@ -132,9 +132,4 @@ limited offers, paid discounts, and institution-provided licenses. Eligibility
 and `.edu` requirements are provider-specific; closed/unconfirmed promotions are
 explicitly labeled.
 
-The companion `instances/cnmid/cnmid-2026-student-perks-directory.json` is a
-`learning-library` **pending-review draft** at the requested instance-root
-location, not an automatically published pin. The content suite explicitly checks
-it against the unchanged Corkboard schema. The existing published-data validator
-and UI still read only the published collection; no publication pipeline or
-validation contract was changed.
+The published `instances/cnmid/data/published/cnmid-2026-student-perks-directory.json` record is live on the CNMid Corkboard and validated in CI alongside all 37 published items.
