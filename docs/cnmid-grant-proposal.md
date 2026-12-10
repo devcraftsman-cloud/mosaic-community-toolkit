@@ -15,7 +15,7 @@ Across Madison, Chicago, Milwaukee, and Michigan, thousands of cloud-native engi
 ## 4. Scoped Milestones
 | Milestone | Key Deliverables | Verification Metric |
 | :--- | :--- | :--- |
-| **M1: Public Portal & Self-Service Kit** | Live web deployment at `cnmid.tech`, contributor governance docs, and `instances/template/` quickstart | Public URL live + 100% CI pass rate across 76+ tests |
+| **M1: Public Portal & Self-Service Kit** | Live web deployment at `mosaictoolkit.tech`, contributor governance docs, and `instances/template/` quickstart | Public URL live + 100% CI pass rate across 76+ tests |
 | **M2: Midwest & Campus Expansion** | Onboard 4+ regional chapters/campus AI clubs (Madison, Chicago, Milwaukee, Michigan) + ICS/RSS feeds | >= 4 active `instances/*` directories with localized `sources.json` |
 | **M3: Open Talks & CFP Discovery Index** | Automated regional CFP tracking, recorded talk indexing, and public speaker directory | >= 75 validated records including speaker and talk entries |
 

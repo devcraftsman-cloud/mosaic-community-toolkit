@@ -3,7 +3,7 @@
 > Regional open-source intelligence hub connecting cloud-native builders, AI engineers, and university students across Madison, Chicago, Milwaukee, and Michigan.
 
 ## Mission & Regional Scope
-**Cloud Native Midwest (CNMid)** eliminates fragmented event discovery and resource silos across the Upper Midwest by aggregating verified technical meetups, recorded conference talks, open-source workshops, and student developer perks into a single, schema-validated Community Corkboard (`cnmid.tech`).
+**Cloud Native Midwest (CNMid)** eliminates fragmented event discovery and resource silos across the Upper Midwest by aggregating verified technical meetups, recorded conference talks, open-source workshops, and student developer perks into a single, schema-validated Community Corkboard (`mosaictoolkit.tech`).
 
 ### Geographic Footprint & Partner Ecosystem
 * **Core Hubs:** Madison, WI; Chicago, IL; Milwaukee, WI; and Michigan regional chapters.

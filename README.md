@@ -24,7 +24,7 @@ flowchart LR
 * **Multi-Chapter Ready:** Replicable starter kit in `instances/template/` with full step-by-step instructions in [REPLICATION.md](./REPLICATION.md) and transparent unit economics in [COST-MODEL.md](./COST-MODEL.md).
 
 ## Scoped Grant Roadmap & Sustainability
-1. **Milestone 1 — Multi-Chapter Self-Service & Public Portal:** Launch public web deployment (`cnmid.tech`), finalize `instances/template/` onboarding docs, and ship contributor governance (`LICENSE`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`).
+1. **Milestone 1 — Multi-Chapter Self-Service & Public Portal:** Launch public web deployment (`mosaictoolkit.tech`), finalize `instances/template/` onboarding docs, and ship contributor governance (`LICENSE`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`).
 2. **Milestone 2 — Midwest Regional & Campus Expansion:** Onboard partner chapters and student AI clubs across Madison, Chicago, Milwaukee, and Michigan with localized `sources.json` feeds and calendar/RSS exports.
 3. **Milestone 3 — Open Talks & CFP Discovery Index:** Expand automated discovery of regional CFP deadlines, recorded talks, and schema-validated speaker directories.
 4. **Post-Grant Sustainability:** Static Git-backed JSON storage + free-tier LLM extraction + hard-capped weekly scrape budgets keep recurring operating costs near **$0/month**.
