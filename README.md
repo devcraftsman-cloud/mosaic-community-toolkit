@@ -30,7 +30,7 @@ flowchart LR
 4. **Post-Grant Sustainability:** Static Git-backed JSON storage + free-tier LLM extraction + hard-capped weekly scrape budgets keep recurring operating costs near **$0/month**.
 
 ## Project Structure
-- `/client`: Next.js frontend application with terminal-inspired UI components.
+- `/client`: Vite + React frontend application with terminal-inspired UI components.
 - `/server`: Python/Flask API endpoints for AI models and agentic workflows.
 - `/docs`: Workshop guides, event documentation, and architecture notes.
 
