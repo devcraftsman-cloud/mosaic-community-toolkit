@@ -130,7 +130,7 @@ function providers(items: object[] = []) {
   const fetchImpl: typeof fetch = async (input) => {
     const url = String(input);
     calls.push(url);
-    if (url === "https://api.firecrawl.dev/v1/scrape") {
+    if (url === "https://api.firecrawl.dev/v2/scrape") {
       return Response.json({ data: { markdown: "Example resource page" } });
     }
     if (url.startsWith("https://generativelanguage.googleapis.com/")) {

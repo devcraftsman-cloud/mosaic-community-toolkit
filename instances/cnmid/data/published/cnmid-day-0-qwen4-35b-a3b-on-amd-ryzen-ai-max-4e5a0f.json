@@ -1,0 +1,48 @@
+{
+  "id": "cnmid-day-0-qwen4-35b-a3b-on-amd-ryzen-ai-max-4e5a0f",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "builders-corner",
+  "title": "Day 0 Qwen4 35B A3B on AMD Ryzen AI Max",
+  "summary": "Explore Day 0 support and technical implementation details for running the Qwen4 35B A3B model efficiently on AMD Ryzen AI Max processors.",
+  "canonicalUrl": "https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-qwen4-35b-a3b-on-amd-ryzen-ai-max.html",
+  "alternateUrls": [],
+  "sourceId": "amd-developer-hub",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "AMD"
+  },
+  "participation": {
+    "mode": "rsvp-requested"
+  },
+  "dates": {
+    "startsAt": "2026-12-09T00:00:00Z",
+    "discoveredAt": "2026-12-10T16:22:55.152Z",
+    "lastVerifiedAt": "2026-12-10T16:31:11.244Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "amd",
+    "rocm",
+    "ai-hardware",
+    "ryzen-ai",
+    "ai-models"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-10T16:22:55.152Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://www.amd.com/en/developer/resources/technical-articles.html"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:11.244Z",
+      "actor": "human-editor",
+      "action": "published",
+      "note": "Approved and promoted from pending review"
+    }
+  ]
+}

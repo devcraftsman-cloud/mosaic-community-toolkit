@@ -1,0 +1,48 @@
+{
+  "id": "cnmid-multi-agent-orchestration-with-watsonx-o-787409",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "learning-library",
+  "title": "Multi-agent orchestration with watsonx Orchestrate",
+  "summary": "A hands-on journey to design, extend, and integrate AI agents by using Langflow, IBM Granite models, Astra DB, the AI Gateway, and a custom user interface on watsonx Orchestrate.",
+  "canonicalUrl": "https://developer.ibm.com/learningpaths/watsonx-orchestrate-multiagent-orchestration/",
+  "alternateUrls": [],
+  "sourceId": "ibm-developer-paths",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "IBM Developer"
+  },
+  "participation": {
+    "mode": "async-contribution"
+  },
+  "dates": {
+    "discoveredAt": "2026-12-10T16:22:50.836Z",
+    "lastVerifiedAt": "2026-12-10T16:31:11.244Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "ibm",
+    "ai",
+    "open-source",
+    "free-course",
+    "multi-agent",
+    "watsonx"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-10T16:22:50.836Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://developer.ibm.com/learningpaths/"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:11.244Z",
+      "actor": "human-editor",
+      "action": "published",
+      "note": "Approved and promoted from pending review"
+    }
+  ]
+}

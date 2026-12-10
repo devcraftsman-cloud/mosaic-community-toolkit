@@ -1,0 +1,52 @@
+{
+  "id": "cnmid-midwestcon-2026-four-days-of-keynotes-pa-f8ef9e",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "learning-library",
+  "title": "MidwestCon 2026: Four Days of Keynotes, Panels, and Hands-On Training",
+  "summary": "Join MidwestCon 2026 for four comprehensive days of keynotes, panels, debates, and hands-on training focusing on workforce development, economic growth, and AI governance at the 1819 Innovation Hub.",
+  "canonicalUrl": "https://midwestcon.live/agenda/#schedule",
+  "alternateUrls": [],
+  "location": {
+    "mode": "in-person",
+    "city": "Cincinnati",
+    "state": "OH"
+  },
+  "sourceId": "midwestcon-2026-talks",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "Disruption Now"
+  },
+  "participation": {
+    "mode": "async-contribution"
+  },
+  "dates": {
+    "startsAt": "2026-09-08T16:00:00.000Z",
+    "discoveredAt": "2026-12-10T16:27:36.744Z",
+    "lastVerifiedAt": "2026-12-10T16:31:11.244Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "talks-and-presentations",
+    "midwest-tech",
+    "ai-agents",
+    "learning-library"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-10T16:27:36.744Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://midwestcon.live/agenda/"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:11.244Z",
+      "actor": "human-editor",
+      "action": "published",
+      "note": "Approved and promoted from pending review"
+    }
+  ]
+}

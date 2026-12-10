@@ -9,6 +9,45 @@
   ],
   "targets": [
     {
+      "sourceId": "midwestcon-2026-talks",
+      "url": "https://midwestcon.live/agenda/",
+      "category": "learning-library",
+      "tags": [
+        "talks-and-presentations",
+        "midwest-tech",
+        "ai-agents"
+      ],
+      "maxCredits": 1,
+      "enabled": true,
+      "lastScrapedAt": "2026-12-10T16:27:32.084Z"
+    },
+    {
+      "sourceId": "aws-community-day-midwest-talks",
+      "url": "https://www.midwestcommunityday.com/",
+      "category": "learning-library",
+      "tags": [
+        "talks-and-presentations",
+        "midwest-tech",
+        "aws"
+      ],
+      "maxCredits": 1,
+      "enabled": true,
+      "lastScrapedAt": "2026-12-10T16:27:36.746Z"
+    },
+    {
+      "sourceId": "cncf-online-programs-talks",
+      "url": "https://www.cncf.io/online-programs/",
+      "category": "learning-library",
+      "tags": [
+        "talks-and-presentations",
+        "cloud-native",
+        "webinars"
+      ],
+      "maxCredits": 1,
+      "enabled": true,
+      "lastScrapedAt": "2026-12-10T16:27:38.624Z"
+    },
+    {
       "sourceId": "cncf-free-courses",
       "url": "https://training.linuxfoundation.org/resources/?_sft_content_type=free-course",
       "category": "learning-library",
@@ -18,7 +57,7 @@
       ],
       "maxCredits": 1,
       "enabled": true,
-      "lastScrapedAt": "2026-12-02T20:01:11.182Z"
+      "lastScrapedAt": "2026-12-10T16:22:55.154Z"
     },
     {
       "sourceId": "free-programming-books",
@@ -30,7 +69,7 @@
       ],
       "maxCredits": 1,
       "enabled": true,
-      "lastScrapedAt": "2026-12-02T20:01:20.677Z"
+      "lastScrapedAt": "2026-12-10T16:27:42.633Z"
     },
     {
       "sourceId": "madison-cncf-chapter",
@@ -42,7 +81,7 @@
       ],
       "maxCredits": 1,
       "enabled": true,
-      "lastScrapedAt": "2026-12-02T20:01:25.838Z"
+      "lastScrapedAt": "2026-12-10T16:27:59.719Z"
     },
     {
       "sourceId": "chicago-cncf-chapter",
@@ -54,7 +93,7 @@
       ],
       "maxCredits": 1,
       "enabled": true,
-      "lastScrapedAt": "2026-11-23T15:15:19.412Z"
+      "lastScrapedAt": "2026-12-10T16:19:05.805Z"
     },
     {
       "sourceId": "uw-madison-cs-events",
@@ -66,7 +105,7 @@
       ],
       "maxCredits": 1,
       "enabled": true,
-      "lastScrapedAt": "2026-11-23T15:15:19.805Z"
+      "lastScrapedAt": "2026-12-10T16:19:06.012Z"
     },
     {
       "sourceId": "huggingface-learn",
@@ -79,7 +118,7 @@
         "open-source"
       ],
       "enabled": true,
-      "lastScrapedAt": "2026-11-23T15:18:38.954Z"
+      "lastScrapedAt": "2026-12-10T16:19:06.131Z"
     },
     {
       "sourceId": "google-skills-paths",
@@ -92,7 +131,7 @@
         "skill-badge"
       ],
       "enabled": true,
-      "lastScrapedAt": "2026-11-23T15:19:31.818Z"
+      "lastScrapedAt": "2026-12-10T16:19:06.172Z"
     },
     {
       "sourceId": "nvidia-dli-free",
@@ -105,7 +144,7 @@
         "free-course"
       ],
       "enabled": true,
-      "lastScrapedAt": "2026-11-23T15:19:41.425Z"
+      "lastScrapedAt": "2026-12-10T16:19:06.212Z"
     },
     {
       "sourceId": "aws-free-digital-training",
@@ -117,7 +156,7 @@
         "free-course"
       ],
       "enabled": true,
-      "lastScrapedAt": "2026-11-23T15:19:51.848Z"
+      "lastScrapedAt": "2026-12-10T16:22:38.174Z"
     },
     {
       "sourceId": "ibm-developer-paths",
@@ -130,7 +169,7 @@
         "free-course"
       ],
       "enabled": true,
-      "lastScrapedAt": "2026-11-23T15:20:01.906Z"
+      "lastScrapedAt": "2026-12-10T16:22:45.754Z"
     },
     {
       "sourceId": "github-skills",
@@ -143,7 +182,7 @@
         "free-course"
       ],
       "enabled": true,
-      "lastScrapedAt": "2026-12-02T20:00:23.278Z"
+      "lastScrapedAt": "2026-12-10T16:22:50.839Z"
     },
     {
       "sourceId": "amd-developer-hub",
@@ -155,7 +194,7 @@
         "ai-hardware"
       ],
       "enabled": true,
-      "lastScrapedAt": "2026-12-02T20:00:53.961Z"
+      "lastScrapedAt": "2026-12-10T16:22:53.098Z"
     }
   ]
 }

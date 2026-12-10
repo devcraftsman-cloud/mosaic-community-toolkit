@@ -1,0 +1,52 @@
+{
+  "id": "cnmid-aws-community-day-midwest-2026-d5d1c4",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "learning-library",
+  "title": "AWS Community Day Midwest 2026",
+  "summary": "Join the 8th annual AWS Community Day Midwest in Indianapolis for a full day of user-run technical talks, networking, and expert keynotes focused on cloud architecture and AWS.",
+  "canonicalUrl": "https://www.midwestcommunityday.com/",
+  "alternateUrls": [],
+  "location": {
+    "mode": "in-person",
+    "city": "Indianapolis",
+    "state": "IN"
+  },
+  "sourceId": "aws-community-day-midwest-talks",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "AWS Midwest Community"
+  },
+  "participation": {
+    "mode": "async-contribution"
+  },
+  "dates": {
+    "startsAt": "2026-06-24T09:00:00Z",
+    "discoveredAt": "2026-12-10T16:27:38.623Z",
+    "lastVerifiedAt": "2026-12-10T16:31:11.244Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "talks-and-presentations",
+    "midwest-tech",
+    "aws",
+    "learning-library"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-10T16:27:38.623Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://www.midwestcommunityday.com/"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:11.244Z",
+      "actor": "human-editor",
+      "action": "published",
+      "note": "Approved and promoted from pending review"
+    }
+  ]
+}

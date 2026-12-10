@@ -1,0 +1,48 @@
+{
+  "id": "cnmid-accelerating-gemm-with-multicast-on-mi45-aadd2b",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "builders-corner",
+  "title": "Accelerating GEMM with Multicast on MI455X: A Gluon Walkthrough",
+  "summary": "Discover how to leverage multicast capabilities on AMD Instinct MI455X GPUs using a Triton Gluon walkthrough to accelerate GEMM operations.",
+  "canonicalUrl": "https://rocm.blogs.amd.com/software-tools-optimization/triton-gluon-multicast/README.html",
+  "alternateUrls": [],
+  "sourceId": "amd-developer-hub",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "AMD ROCm Blogs"
+  },
+  "participation": {
+    "mode": "rsvp-requested"
+  },
+  "dates": {
+    "startsAt": "2026-12-07T00:00:00Z",
+    "discoveredAt": "2026-12-10T16:22:55.152Z",
+    "lastVerifiedAt": "2026-12-10T16:31:11.244Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "amd",
+    "rocm",
+    "ai-hardware",
+    "gpu-optimization",
+    "triton"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-10T16:22:55.152Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://www.amd.com/en/developer/resources/technical-articles.html"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:11.244Z",
+      "actor": "human-editor",
+      "action": "published",
+      "note": "Approved and promoted from pending review"
+    }
+  ]
+}

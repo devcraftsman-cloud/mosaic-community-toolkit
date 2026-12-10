@@ -13,9 +13,9 @@
     "disallowPdfParsing": true
   },
   "usage": {
-    "creditsConsumedTotal": 33,
-    "creditsConsumedCurrentWeek": 5,
-    "weekStartIso": "2026-11-25T20:00:23.275Z",
+    "creditsConsumedTotal": 48,
+    "creditsConsumedCurrentWeek": 15,
+    "weekStartIso": "2026-12-03T16:27:32.077Z",
     "runs": [
       {
         "timestamp": "2026-11-19T23:36:47.923Z",
@@ -59,6 +59,21 @@
       },
       {
         "timestamp": "2026-12-02T20:01:32.382Z",
+        "creditsSpent": 5,
+        "targetsChecked": 5
+      },
+      {
+        "timestamp": "2026-12-10T16:19:06.257Z",
+        "creditsSpent": 5,
+        "targetsChecked": 5
+      },
+      {
+        "timestamp": "2026-12-10T16:23:11.295Z",
+        "creditsSpent": 5,
+        "targetsChecked": 5
+      },
+      {
+        "timestamp": "2026-12-10T16:28:14.557Z",
         "creditsSpent": 5,
         "targetsChecked": 5
       }

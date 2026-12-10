@@ -83,7 +83,7 @@ export async function runDiscovery(options: DiscoveryOptions = {}) {
       // Count attempts before calling Firecrawl, including requests that later throw.
       creditsSpent++;
       target.lastScrapedAt = now().toISOString();
-      const fcRes = await fetchProvider("https://api.firecrawl.dev/v1/scrape", {
+      const fcRes = await fetchProvider("https://api.firecrawl.dev/v2/scrape", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

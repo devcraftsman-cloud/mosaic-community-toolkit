@@ -1,0 +1,46 @@
+{
+  "id": "cnmid-free-programming-books-english-by-subjec-36800c",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid"
+  ],
+  "category": "learning-library",
+  "title": "Free Programming Books - English By Subject",
+  "summary": "Discover an extensive open-source library of free programming and computer science books organized by specific subjects and topics.",
+  "canonicalUrl": "https://ebookfoundation.github.io/free-programming-books/books/free-programming-books-subjects.html",
+  "alternateUrls": [],
+  "sourceId": "free-programming-books",
+  "sourceType": "firecrawl-discovered",
+  "attribution": {
+    "publisherName": "Free Ebook Foundation"
+  },
+  "participation": {
+    "mode": "async-contribution"
+  },
+  "dates": {
+    "discoveredAt": "2026-12-10T16:27:59.717Z",
+    "lastVerifiedAt": "2026-12-10T16:31:11.244Z"
+  },
+  "status": "approved",
+  "isSponsored": false,
+  "tags": [
+    "free-downloadable-books",
+    "open-source",
+    "computer-science",
+    "learning-library"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-10T16:27:59.717Z",
+      "actor": "firecrawl-gemini-worker",
+      "action": "discovered-pending-review",
+      "note": "Scraped from https://ebookfoundation.github.io/free-programming-books/"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:11.244Z",
+      "actor": "human-editor",
+      "action": "published",
+      "note": "Approved and promoted from pending review"
+    }
+  ]
+}
