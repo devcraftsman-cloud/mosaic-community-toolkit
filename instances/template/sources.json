@@ -1,0 +1,17 @@
+{
+  "instanceId": "example-chapter",
+  "targets": [
+    {
+      "sourceId": "cncf-online-programs-talks",
+      "url": "https://www.cncf.io/online-programs/",
+      "category": "learning-library",
+      "tags": [
+        "talks-and-presentations",
+        "cloud-native",
+        "webinars"
+      ],
+      "maxCredits": 1,
+      "enabled": true
+    }
+  ]
+}

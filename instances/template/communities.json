@@ -1,0 +1,18 @@
+{
+  "instanceId": "example-chapter",
+  "displayName": "Example Cloud Native & AI Chapter",
+  "region": "Midwest, USA",
+  "communities": [
+    {
+      "id": "example-chapter",
+      "name": "Example Cloud Native & AI Chapter",
+      "shortName": "ExampleCN",
+      "website": "https://example.org",
+      "primaryFocus": [
+        "cloud-native",
+        "ai-engineering",
+        "open-source"
+      ]
+    }
+  ]
+}

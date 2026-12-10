@@ -2,6 +2,33 @@
 
 > Open-source infrastructure, interactive AI fine-tuning workshops, and developer tooling for the MOSAIC community.
 
+## Architecture & Discovery Pipeline
+
+```mermaid
+flowchart LR
+    A[instances/*/sources.json] --> B{Fail-Closed Budget Guard<br/>credit-ledger.json <= 35/wk}
+    B -->|Allowed| C[Firecrawl v2/scrape<br/>Markdown Extraction]
+    B -->|Blocked| X[Safe Exit: 0 Credits Spent]
+    C --> D[Gemini Flash-Lite<br/>Structured JSON Extraction]
+    D --> E[data/pending/<br/>status: pending-review]
+    E --> F[Human Maintainer Review<br/>+ provenanceLog Audit]
+    F --> G[data/published/<br/>status: active]
+    G --> H[AJV Schema Validation & CI<br/>76 Automated Tests]
+    H --> I[Public Corkboard UI<br/>Discover · Participate · Explore]
+```
+
+## Live Impact & Engineering Scorecard
+* **37 Published Corkboard Records (`instances/cnmid`):** Verified regional meetups, MidwestCon & AWS Community Day talks, AI/cloud courses, and open-source builders' resources.
+* **66-Resource 2026 Student Perks Directory:** Curated across 8 technical categories for university builders and hackathon participants.
+* **76 Automated Contract & Unit Tests:** Covering Draft-07 event/speaker schemas, rolling 7-day budget enforcement, and content regression checks.
+* **Multi-Chapter Ready:** Replicable starter kit in `instances/template/` with full step-by-step instructions in [REPLICATION.md](./REPLICATION.md) and transparent unit economics in [COST-MODEL.md](./COST-MODEL.md).
+
+## Scoped Grant Roadmap & Sustainability
+1. **Milestone 1 — Multi-Chapter Self-Service & Public Portal:** Launch public web deployment (`cnmid.tech`), finalize `instances/template/` onboarding docs, and ship contributor governance (`LICENSE`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`).
+2. **Milestone 2 — Midwest Regional & Campus Expansion:** Onboard partner chapters and student AI clubs across Madison, Chicago, Milwaukee, and Michigan with localized `sources.json` feeds and calendar/RSS exports.
+3. **Milestone 3 — Open Talks & CFP Discovery Index:** Expand automated discovery of regional CFP deadlines, recorded talks, and schema-validated speaker directories.
+4. **Post-Grant Sustainability:** Static Git-backed JSON storage + free-tier LLM extraction + hard-capped weekly scrape budgets keep recurring operating costs near **$0/month**.
+
 ## Project Structure
 - `/client`: Next.js frontend application with terminal-inspired UI components.
 - `/server`: Python/Flask API endpoints for AI models and agentic workflows.
