@@ -195,6 +195,30 @@
       ],
       "enabled": true,
       "lastScrapedAt": "2026-12-10T16:22:53.098Z"
+    },
+    {
+      "sourceId": "bond-community-ai",
+      "url": "https://app.bondcommunity.ai/dashboard",
+      "category": "community-board",
+      "tags": [
+        "ai-community",
+        "ai-agents",
+        "networking"
+      ],
+      "maxCredits": 1,
+      "enabled": true
+    },
+    {
+      "sourceId": "working-nomads-usa",
+      "url": "https://www.workingnomads.com/jobs?location=usa",
+      "category": "community-board",
+      "tags": [
+        "remote-jobs",
+        "usa",
+        "careers"
+      ],
+      "maxCredits": 1,
+      "enabled": true
     }
   ]
 }
