@@ -1,12 +1,54 @@
 {
   "id": "mltechniques-free-technical-articles",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid",
+    "cloud-native-madison",
+    "aaif-madison",
+    "mosaic"
+  ],
+  "category": "learning-library",
   "title": "MLTechniques: Free Technical Articles & PDF Library (AI, RAG, Agents & Math)",
-  "type": "resource",
-  "organization": "MLTechniques",
-  "location": "Online / Free PDF",
-  "url": "https://mltechniques.com/",
   "summary": "A free archive of 60+ downloadable technical PDFs covering AI agents, enterprise RAG, LLM evaluation metrics, explainable AI, synthetic data, and optimization. Standout reads include #58 (AI Agent for Anomaly Detection), #48 (LLM Deep Contextual Retrieval & Multi-Index Chunking), #45 (Hyperfast Contextual Custom LLM with Agents & Distillation), #41 (GenAI Evaluation Metrics), #46 (Building a Ranking System to Enhance Prompt Results), #68 (Zero-Backprop Hybrid DNN), and #2 (Interpretable ML on Synthetic Data). Note: items marked with †† require author authorization.",
-  "tags": ["ai", "machine-learning", "llm", "rag", "ai-agents", "evaluation", "free-pdf", "resource"],
-  "source": "curated",
-  "status": "published"
+  "canonicalUrl": "https://mltechniques.com/",
+  "alternateUrls": [],
+  "location": {
+    "mode": "online"
+  },
+  "sourceId": "organizer-manual",
+  "sourceType": "organizer-published",
+  "attribution": {
+    "publisherName": "MLTechniques",
+    "authorName": "Britany Taylor"
+  },
+  "participation": {
+    "mode": "open-access",
+    "actionUrl": "https://mltechniques.com/",
+    "notes": "Free downloadable PDFs; items marked with †† require author authorization."
+  },
+  "dates": {
+    "discoveredAt": "2026-12-20T15:36:00-06:00",
+    "lastVerifiedAt": "2026-12-20T15:36:00-06:00"
+  },
+  "status": "approved",
+  "humanVerifiedBy": "britany",
+  "humanVerifiedAt": "2026-12-20T15:36:00-06:00",
+  "isSponsored": false,
+  "tags": [
+    "ai",
+    "machine-learning",
+    "llm",
+    "rag",
+    "ai-agents",
+    "evaluation",
+    "free-pdf",
+    "resource"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-20T15:36:00-06:00",
+      "actor": "britany",
+      "action": "curated-and-schema-updated"
+    }
+  ]
 }

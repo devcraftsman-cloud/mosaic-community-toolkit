@@ -1,12 +1,51 @@
 {
   "id": "product-hunt-discovery",
+  "instanceId": "cnmid",
+  "communityIds": [
+    "cnmid",
+    "cloud-native-madison",
+    "aaif-madison",
+    "mosaic"
+  ],
+  "category": "builders-corner",
   "title": "Product Hunt (Tech & AI Product Discovery)",
-  "type": "resource",
-  "organization": "Product Hunt",
-  "location": "Online",
-  "url": "https://www.producthunt.com/",
   "summary": "Daily discovery board for newly launched developer tools, open-source projects, and AI products.",
-  "tags": ["product-discovery", "developer-tools", "ai", "startups", "resource"],
-  "source": "curated",
-  "status": "published"
+  "canonicalUrl": "https://www.producthunt.com/",
+  "alternateUrls": [],
+  "location": {
+    "mode": "online"
+  },
+  "sourceId": "organizer-manual",
+  "sourceType": "organizer-published",
+  "attribution": {
+    "publisherName": "Product Hunt",
+    "authorName": "Britany Taylor"
+  },
+  "participation": {
+    "mode": "open-access",
+    "actionUrl": "https://www.producthunt.com/",
+    "notes": "Browse newly launched developer tools and AI products daily."
+  },
+  "dates": {
+    "discoveredAt": "2026-12-20T15:36:00-06:00",
+    "lastVerifiedAt": "2026-12-20T15:36:00-06:00"
+  },
+  "status": "approved",
+  "humanVerifiedBy": "britany",
+  "humanVerifiedAt": "2026-12-20T15:36:00-06:00",
+  "isSponsored": false,
+  "tags": [
+    "product-discovery",
+    "developer-tools",
+    "ai",
+    "startups",
+    "resource"
+  ],
+  "provenanceLog": [
+    {
+      "timestamp": "2026-12-20T15:36:00-06:00",
+      "actor": "britany",
+      "action": "curated-and-schema-updated"
+    }
+  ]
 }
