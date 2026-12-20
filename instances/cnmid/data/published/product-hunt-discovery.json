@@ -1,0 +1,12 @@
+{
+  "id": "product-hunt-discovery",
+  "title": "Product Hunt (Tech & AI Product Discovery)",
+  "type": "resource",
+  "organization": "Product Hunt",
+  "location": "Online",
+  "url": "https://www.producthunt.com/",
+  "summary": "Daily discovery board for newly launched developer tools, open-source projects, and AI products.",
+  "tags": ["product-discovery", "developer-tools", "ai", "startups", "resource"],
+  "source": "curated",
+  "status": "published"
+}
