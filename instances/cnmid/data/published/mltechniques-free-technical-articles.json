@@ -9,7 +9,7 @@
   ],
   "category": "learning-library",
   "title": "MLTechniques: Free Technical Articles & PDF Library (AI, RAG, Agents & Math)",
-  "summary": "A free archive of 60+ downloadable technical PDFs covering AI agents, enterprise RAG, LLM evaluation metrics, explainable AI, synthetic data, and optimization. Standout reads include #58 (AI Agent for Anomaly Detection), #48 (LLM Deep Contextual Retrieval & Multi-Index Chunking), #45 (Hyperfast Contextual Custom LLM with Agents & Distillation), #41 (GenAI Evaluation Metrics), #46 (Building a Ranking System to Enhance Prompt Results), #68 (Zero-Backprop Hybrid DNN), and #2 (Interpretable ML on Synthetic Data). Note: items marked with †† require author authorization.",
+  "summary": "Free archive of 60+ technical PDFs on AI agents, RAG, LLM evaluation, explainable AI, synthetic data, and optimization. Highlights include anomaly detection, contextual retrieval, agentic LLMs, ranking, hybrid DNNs, and interpretable ML. Some items require author authorization.",
   "canonicalUrl": "https://mltechniques.com/",
   "alternateUrls": [],
   "location": {
