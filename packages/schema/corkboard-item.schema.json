@@ -54,7 +54,7 @@
     "location": {
       "type": "object",
       "properties": {
-        "mode": { "type": "string", "enum": ["in-person", "virtual", "hybrid"] },
+        "mode": { "type": "string", "enum": ["in-person", "virtual", "hybrid", "online"] },
         "city": { "type": "string" },
         "state": { "type": "string" },
         "venueName": { "type": "string" },
@@ -86,7 +86,8 @@
             "rsvp-requested",
             "registration-required",
             "observer-only",
-            "async-contribution"
+            "async-contribution",
+            "open-access"
           ]
         },
         "actionUrl": { "type": "string", "format": "uri" },
